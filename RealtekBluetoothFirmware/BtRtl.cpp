@@ -27,6 +27,7 @@ static const RtlIcInfo kIcTable[] = {
     { RTL_ROM_LMP_8922A, 0x000a, 0x0c, false, true, "rtl8922au_fw.bin",    NULL,                   "rtl8922au" },
 
     /* v1 (Realtech) firmware */
+    { RTL_ROM_LMP_8723B, 0x000d, 0x08, false, true, "rtl8723d_fw.bin",     NULL,                   "rtl8723du" },
     { RTL_ROM_LMP_8723B, 0x000b, 0x06, false, true, "rtl8723b_fw.bin",     NULL,                   "rtl8723bu" },
     { RTL_ROM_LMP_8821A, 0x000a, 0x06, false, true, "rtl8821a_fw.bin",     NULL,                   "rtl8821au" },
     { RTL_ROM_LMP_8821A, 0x000c, 0x08, false, true, "rtl8821c_fw.bin",     "rtl8821c_config.bin",  "rtl8821cu" },
