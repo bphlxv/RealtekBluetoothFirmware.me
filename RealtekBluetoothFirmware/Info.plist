@@ -1433,6 +1433,23 @@
 			<key>idProduct</key>
 			<integer>58897</integer>
 		</dict>
+		<key>RealtekBluetoothFirmware_0bda_b028</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>org.thegwchr.RealtekBluetoothFirmware</string>
+			<key>IOClass</key>
+			<string>RealtekBluetoothFirmware</string>
+			<key>IOMatchCategory</key>
+			<string>RealtekBluetoothFirmware</string>
+			<key>IOProbeScore</key>
+			<integer>4000</integer>
+			<key>IOProviderClass</key>
+			<string>IOUSBHostDevice</string>
+			<key>idVendor</key>
+			<integer>3034</integer>
+			<key>idProduct</key>
+			<integer>45096</integer>
+		</dict>
 	</dict>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright © 2026 thegwchr. All rights reserved.</string>
